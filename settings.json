@@ -8,7 +8,7 @@
   "server": {
     "ip": "brianyang.aternos.me",
     "port": 45884,
-    "version": "26.3"
+    "version": "1.21.11"
   },
   "position": {
     "enabled": true,
